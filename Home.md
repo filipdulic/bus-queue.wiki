@@ -1,1 +1,3 @@
-![alt-text-1](docs/images/try_recv.png) ![alt-text-2](docs/images/broadcast.png)
+Reciever|Sender
+:-------------------------:|:-------------------------:
+![](https://github.com/filipdulic/bus-queue/raw/master/docs/images/try_recv.png)|![](https://github.com/filipdulic/bus-queue/raw/master/docs/images/broadcast.png)
