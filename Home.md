@@ -1,3 +1,3 @@
 Solarized dark             |  Solarized Ocean
 :-------------------------:|:-------------------------:
-![](https://pasteboard.co/J6Rp0vm.png)  |  ![](https://pasteboard.co/J6RpdDA.png)
+![alt-text-1](https://pasteboard.co/J6Rp0vm.png)  |  ![alt-text-2](https://pasteboard.co/J6RpdDA.png)
