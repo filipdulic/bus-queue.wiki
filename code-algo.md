@@ -1,5 +1,5 @@
 
 code|algoritham
 :-------------------------:|:-------------------------:
-![](../../docs/images/TryRecv.png)|![](../../out/docs/uml/try_recv/TryRecv.png)
-![](../../docs/images/Broadcast.png)|![](../../out/docs/uml/broadcast/Broadcast.png)
+![](images/try_recv.png)|![](uml_diagrams/TryRecv.png)
+![](images/broadcast.png)|![](uml_diagrams/Broadcast.png)
