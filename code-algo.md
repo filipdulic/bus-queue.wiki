@@ -5,4 +5,10 @@ code|algoritham
 ![](images/broadcast.png)|![](uml_diagrams/Broadcast.png)
 
 <!--{ "src/ring_buffer.rs" | match: "(.*fn broadcast[\s\S]*?\})" 1 | code: rust }-->
+```rust
+    pub fn broadcast(&self, object: T) -> Result<(), SendError<T>> {
+        if self.sub_count.get() == 0 {
+            return Err(SendError(object));
+        }
+```
 <!--{ end }-->
