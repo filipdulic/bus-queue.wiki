@@ -12,3 +12,6 @@ code|algoritham
         }
 ```
 <!--{ end }-->
+
+<!--{ "src/ring_buffer.rs" | match: "(.*fn try_recv[\s\S]*?\})" 1 | code: rust }-->
+<!--{ end }-->
