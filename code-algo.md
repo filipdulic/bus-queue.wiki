@@ -14,4 +14,11 @@ code|algoritham
 <!--{ end }-->
 
 <!--{ "src/ring_buffer.rs" | match: "(.*fn try_recv[\s\S]*?\})" 1 | code: rust }-->
+```rust
+    pub fn try_recv(&self, ri: &AtomicCounter, skip_items: usize) -> Result<Arc<T>, TryRecvError> {
+        if ri.get() == self.wi.get() {
+            if self.is_available() {
+                return Err(TryRecvError::Empty);
+            }
+```
 <!--{ end }-->
